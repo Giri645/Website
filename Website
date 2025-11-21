@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intelligent Pedestrian Crossing System</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f7f7f7; }
+    header { background: #1c3d5a; padding: 20px; color: white; text-align: center; }
+    nav { background: #144166; padding: 10px; }
+    nav a { color: white; margin-right: 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 30px; background: white; margin: 20px; border-radius: 10px; }
+    h2 { color: #1c3d5a; }
+    img { max-width: 100%; border-radius: 8px; margin: 10px 0; }
+    video { width: 100%; margin: 10px 0; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    table, th, td { border: 1px solid #ccc; }
+    th, td { padding: 10px; text-align: left; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Intelligent Arduino-Based Pedestrian Crossing System</h1>
+    <p>Final Engineering Project – Week 7 Website</p>
+  </header>
+
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#application">Application</a>
+    <a href="#design">Final Design</a>
+    <a href="#optimisation">Optimisation</a>
+    <a href="#lca">Life Cycle Analysis</a>
+    <a href="#limitations">Limitations</a>
+    <a href="#team">Team Contributions</a>
+    <a href="#downloads">Downloads</a>
+  </nav>
+
+  <!-- OVERVIEW -->
+  <section id="overview">
+    <h2>Project Overview</h2>
+    <p>
+      Our Arduino-based pedestrian crossing system aims to improve safety in areas with low visibility
+      or frequent pedestrian movement. The system uses timed LEDs, sensors, and audio feedback to
+      create a simple and effective safety mechanism.
+    </p>
+    <img src="INSERT_3D_MODEL_IMAGE_HERE" alt="3D Model" />
+    <img src="INSERT_TINKERCAD_SCREENSHOT_HERE" alt="Tinkercad Model" />
+  </section>
+
+  <!-- APPLICATION -->
+  <section id="application">
+    <h2>Device Application</h2>
+    <p>
+      The system detects pedestrians using a push-button or ultrasonic sensor. Once triggered, it runs a
+      sequence of LEDs and audio signals to indicate when it is safe to cross. The design is ideal for schools,
+      neighbourhood streets, and community areas where pedestrian awareness is important.
+    </p>
+    <img src="INSERT_LED_SEQUENCE_IMAGE_HERE" alt="LED sequence" />
+  </section>
+
+  <!-- FINAL DESIGN -->
+  <section id="design">
+    <h2>Final Prototype Demonstration</h2>
+    <video controls>
+      <source src="INSERT_VIDEO_FILE_HERE" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <p><strong>Tinkercad Circuit Link:</strong> <a href="https://www.tinkercad.com/things/7ibXviy2x6R-arduino-circuit" target="_blank">View Circuit</a></p>
+    <img src="INSERT_FINAL_CIRCUIT_IMAGE_HERE" alt="Circuit" />
+  </section>
+
+  <!-- OPTIMISATION -->
+  <section id="optimisation">
+    <h2>Optimisation Approaches</h2>
+    <p>
+      We improved the design using simpler wiring, energy-efficient LEDs, better timing logic, and a durable
+      casing concept suitable for outdoor conditions.
+    </p>
+    <img src="INSERT_OPTIMISATION_IMAGE_HERE" alt="Optimisation" />
+  </section>
+
+  <!-- LCA -->
+  <section id="lca">
+    <h2>Life Cycle Analysis</h2>
+    <p>
+      Our LCA covers materials, manufacturing, transportation, usage, and disposal. The device has a low
+      operational impact but must be recycled properly due to electronic components.
+    </p>
+    <img src="INSERT_LCA_IMAGE_HERE" alt="LCA" />
+  </section>
+
+  <!-- LIMITATIONS -->
+  <section id="limitations">
+    <h2>What Could Not Be Achieved</h2>
+    <p>
+      Due to time limitations and uneven participation, we were unable to finish a full physical build with a
+      complete casing. Some timing refinements and hardware polishing were not achievable in the given time.
+    </p>
+  </section>
+
+  <!-- TEAM CONTRIBUTIONS -->
+  <section id="team">
+    <h2>Team Contributions</h2>
+    <table>
+      <tr>
+        <th>Member</th>
+        <th>Contributions</th>
+      </tr>
+      <tr>
+        <td>Saumya</td>
+        <td>Problem statement, agendas, design work, Week 7 application + limitations</td>
+      </tr>
+      <tr>
+        <td>Giri</td>
+        <td>FMEA, final Tinkercad circuit, pairwise comparison, website assembly</td>
+      </tr>
+      <tr>
+        <td>Liheng</td>
+        <td>3D structures, LCA, charts</td>
+      </tr>
+      <tr>
+        <td>Nicholas</td>
+        <td>Conceptualisation, system engineering, optimisation</td>
+      </tr>
+      <tr>
+        <td>Tristan</td>
+        <td>Components table (Week 4 only)</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- DOWNLOADS -->
+  <section id="downloads">
+    <h2>Downloads</h2>
+    <ul>
+      <li>Week 4–7 Report (PDF)</li>
+      <li>Arduino Code (.ino)</li>
+      <li>FMEA Table</li>
+      <li>3D Model Images</li>
+    </ul>
+  </section>
+
+</body>
+</html>
